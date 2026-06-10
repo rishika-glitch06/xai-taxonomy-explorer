@@ -1,0 +1,22 @@
+Method,Task,Scope,Approach,Model_Type,Output,Strengths,Limitations,Best_For
+SHAP,Tabular,Local,Feature Attribution,Model Agnostic,Feature Importance,Consistent and theoretically grounded explanations,Computationally expensive on large datasets,Tabular ML Models
+LIME,Tabular,Local,Feature Attribution,Model Agnostic,Feature Importance,Easy to understand and model independent,Can produce unstable explanations,Quick Local Explanations
+Counterfactuals,Tabular,Local,Recourse,Model Agnostic,Alternative Scenario,Actionable recommendations for users,May generate unrealistic scenarios,Decision Support Systems
+Decision Rules,Tabular,Global,Rule Based,Interpretable,Rules,Highly interpretable for humans,Limited performance on complex patterns,Interpretable ML
+Partial Dependence Plots,Tabular,Global,Feature Attribution,Model Agnostic,Feature Effect Visualization,Shows global feature impact,Assumes feature independence,Feature Analysis
+GradCAM,Image,Local,Visual Attribution,Deep Learning,Heatmap,Easy visual interpretation of CNN predictions,Works mainly with CNN architectures,Computer Vision
+Saliency Maps,Image,Local,Visual Attribution,Deep Learning,Heatmap,Simple gradient based visualization,Can be noisy and unstable,Image Classification
+LRP,Image,Local,Visual Attribution,Deep Learning,Heatmap,Detailed relevance propagation,More complex implementation,Deep Neural Networks
+Integrated Gradients,Image,Local,Visual Attribution,Deep Learning,Feature Importance,Satisfies attribution axioms,Requires baseline selection,Image Explainability
+Attention Visualization,Text,Local,Attention Based,Transformer,Attention Scores,Useful for transformer models,Attention is not always explanation,NLP Models
+SHAP for NLP,Text,Local,Feature Attribution,Model Agnostic,Word Importance,Provides token level explanations,Computationally expensive,Text Classification
+LIME for NLP,Text,Local,Feature Attribution,Model Agnostic,Word Importance,Easy local explanations,May vary across runs,NLP Interpretation
+Policy Visualization,Reinforcement Learning,Local,Policy Analysis,RL Agent,Policy Explanation,Helps understand agent behavior,Limited scalability,Reinforcement Learning
+Reward Attribution,Reinforcement Learning,Local,Attribution,RL Agent,Reward Breakdown,Explains reward contribution,Difficult in complex environments,RL Research
+Policy Summarization,Reinforcement Learning,Global,Rule Based,RL Agent,Rules,Summarizes learned behavior,May oversimplify policies,RL Analysis
+Surrogate Models,Any,Global,Model Simplification,Model Agnostic,Interpretable Model,Explains black box models globally,Approximation may lose fidelity,Model Understanding
+Feature Importance,Any,Global,Feature Attribution,Model Agnostic,Ranked Features,Simple and intuitive,Does not explain individual predictions,Global Explainability
+Anchors,Any,Local,Rule Based,Model Agnostic,Decision Rules,High precision local explanations,Can be computationally expensive,Local Rule Discovery
+AIX360 Toolkit,Any,Global,Toolkit,IBM,Toolkit Support,Large collection of XAI algorithms,Requires setup and learning,Research and Development
+InterpretML,Any,Global,Toolkit,Microsoft,Toolkit Support,Unified framework for explainability,Limited advanced visualization,Practical XAI Development
+Alibi Explain,Any,Global,Toolkit,Seldon,Toolkit Support,Supports multiple XAI approaches,Steeper learning curve,Production XAI Systems
